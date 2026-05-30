@@ -10,4 +10,5 @@ namespace LibraryManagement_API.Data;
         }
 
         public DbSet<Book> Books { get; set; }
+        public DbSet<Contact> Contacts { get; set; }
     }

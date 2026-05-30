@@ -50,6 +50,7 @@ public class BookRepository : IBookRepository
             Title = book.Title,
             Author = book.Author,
             Category = book.Category,
+            Price = book.Price,
             Quantity = book.Quantity,
             CreatedAt = DateTime.Now
         };

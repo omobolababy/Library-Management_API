@@ -131,3 +131,4 @@ C:\Users\USER\RiderProjects\LibraryManagement_API\LibraryManagement_API\obj\Debu
 C:\Users\USER\RiderProjects\LibraryManagement_API\LibraryManagement_API\obj\Debug\net8.0\LibraryManagement_API.pdb
 C:\Users\USER\RiderProjects\LibraryManagement_API\LibraryManagement_API\obj\Debug\net8.0\LibraryManagement_API.genruntimeconfig.cache
 C:\Users\USER\RiderProjects\LibraryManagement_API\LibraryManagement_API\obj\Debug\net8.0\ref\LibraryManagement_API.dll
+C:\Users\USER\RiderProjects\LibraryManagement_API\LibraryManagement_API\obj\Debug\net8.0\LibraryManagement_API.sourcelink.json
